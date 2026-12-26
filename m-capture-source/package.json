@@ -1,0 +1,6 @@
+{"name":"m-capture","productName":"M Capture","version":"1.0.0","description":"M Capture screen recorder","author":"M Capture","main":"main.js",
+"scripts":{"start":"electron .","dist":"electron-builder --win nsis --x64 --publish never"},
+"dependencies":{"@fontsource/poppins":"5.0.14","ffmpeg-static":"5.2.0"},
+"devDependencies":{"electron":"31.7.7","electron-builder":"24.13.3"},
+"build":{"appId":"com.mcapture.recorder","productName":"M Capture","files":["*.js","index.html","style.css","assets/**"],"asarUnpack":["node_modules/ffmpeg-static/**"],
+"win":{"icon":"assets/icon.png"},"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true,"deleteAppDataOnUninstall":false}}}

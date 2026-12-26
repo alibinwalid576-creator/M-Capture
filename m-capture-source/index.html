@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><title>M Capture</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src file: blob:; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="node_modules/@fontsource/poppins/400.css"><link rel="stylesheet" href="node_modules/@fontsource/poppins/600.css"><link rel="stylesheet" href="node_modules/@fontsource/poppins/700.css">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav><img src="assets/logo.png" alt="M Capture"><button data-p="home">Home</button><button data-p="record">Record</button><button data-p="library">Recordings</button><button data-p="settings">Settings</button></nav>
+<main>
+<p id="msg" role="status"></p>
+<section id="home"><h1>Welcome to M Capture</h1><p>Choose a screen or window, then start recording.</p><button class="primary" data-p="record">Start recording</button><p id="status"></p><h2>Recent recordings</h2><div id="recent" class="grid"></div></section>
+<section id="record"><h1>Record</h1><div id="sources" class="grid"></div><button id="refresh">Refresh sources</button>
+<div class="bar"><b id="time">00:00:00</b><span id="state">Ready</span><button id="start" class="primary">Start recording</button><button id="pause" disabled>Pause</button><button id="stop" disabled>Stop and save</button><button id="discard" disabled>Discard</button></div>
+<small>Ctrl+Shift+R starts or stops. Ctrl+Shift+P pauses or resumes.</small></section>
+<section id="library"><h1>Recordings</h1><div id="all" class="grid"></div></section>
+<section id="settings"><h1>Settings</h1>
+<label>Resolution<select id="res"><option value="720">720p</option><option value="1080">1080p</option><option value="native">Native</option></select></label>
+<label>Frame rate<select id="fps"><option value="30">30 FPS</option><option value="60">60 FPS</option></select></label>
+<label><span>Record microphone</span><input type="checkbox" id="mic"></label>
+<label>Microphone<select id="micId"></select></label>
+<button id="test">Test microphone</button> <meter id="level" max="128"></meter>
+<label><span>Record system audio</span><input type="checkbox" id="sys"></label>
+<p>Save folder: <span id="dir"></span></p><button id="change">Change folder</button> <button id="open">Open folder</button>
+<h2>About</h2><p>M Capture 1.0.0<br>© 2026 M Capture</p></section>
+</main><script src="app.js"></script></body></html>
